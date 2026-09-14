@@ -1,0 +1,35 @@
+name: inhINVISIBILITYblock
+version: '${version}'
+main: ru.inh.invisibilityblock.InhInvisibilityBlockPlugin
+api-version: '26.2'
+author: Inh
+description: Персональные виртуальные блоки без изменения мира
+
+commands:
+  inhinvisibilityblock:
+    description: Управление персональными виртуальными блоками
+    usage: /iib <create|createhere|self|remove|removeall|clear|set|list|info|debug>
+    aliases: [iib]
+
+permissions:
+  inhinvisibilityblock.admin:
+    description: Полный доступ к виртуальным блокам
+    default: op
+  inhinvisibilityblock.create:
+    description: Создание виртуальных блоков
+    default: op
+  inhinvisibilityblock.remove:
+    description: Удаление виртуальных блоков
+    default: op
+  inhinvisibilityblock.modify:
+    description: Изменение виртуальных блоков
+    default: op
+  inhinvisibilityblock.list:
+    description: Просмотр виртуальных блоков
+    default: op
+  inhinvisibilityblock.interact:
+    description: Взаимодействие с виртуальными блоками
+    default: op
+  inhinvisibilityblock.api:
+    description: Использование API виртуальных блоков
+    default: op

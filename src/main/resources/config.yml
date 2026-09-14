@@ -1,0 +1,9 @@
+version: 1
+view-distance: 64
+storage:
+  type: yaml
+behavior:
+  persistent: true
+  interactive: true
+debug:
+  enabled: false
